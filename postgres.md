@@ -57,7 +57,7 @@ cd ../../../postgres/
 `vi postgres.yaml`
 
 ```yaml
-piVersion: postgres-operator.crunchydata.com/v1beta1
+apiVersion: postgres-operator.crunchydata.com/v1beta1
 kind: PostgresCluster
 metadata:
   name: <cluster-name>  # Change name as per your choice
